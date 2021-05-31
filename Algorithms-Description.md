@@ -4,7 +4,6 @@
 - [LZW](#lzw)
 - [Deflate](#deflate)
 
-<a name="huffman"/>
 # Huffman
 dsal;
 
