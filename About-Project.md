@@ -10,7 +10,7 @@ Implementation of converter allows specifying algorithm for compression among im
 - Huffman
 - LZ77 (written by using numpy arrays which allows us to compress/decompress audio and videos pretty fast.)
 - LZW
-- Deflate \
+- Deflate
 
 Converter allows compressing your image, video or audio file and saving them in a lossless way in our bzb format.
 ## Player
