@@ -24,6 +24,7 @@ As a data model, LZ77 uses a "sliding" window on the message, divided into two u
 
 #### Example
 Input string: ``` aabbaaaaaaaaabbaaab ```
+
 Output list: ```[(0, 2, 'a'), (0, 2, 'b'), (4, 2, 'a'), (1, 7, 'a'), (11, 5, 'b'), (4, 1, 'b')]```
 
 <a name="lzw"/>
