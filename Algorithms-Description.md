@@ -7,7 +7,13 @@
 <a name="huffman"/>
 
 # Huffman
-dsal;
+Huffman coding is a lossless data compression algorithm. The idea is to assign variable-length codes to input characters, lengths of the assigned codes are based on the frequencies of corresponding characters. The most frequent character gets the smallest code and the least frequent character gets the largest code.
+
+### Short specification
+Using the Huffman Coding technique, we can compress the string to a smaller size.
+Huffman coding first creates a tree using the frequencies of the character and then generates code for each character.
+Once the data is encoded, it has to be decoded. Decoding is done using the same tree.
+Huffman Coding prevents any ambiguity in the decoding process using the concept of prefix code ie. a code associated with a character should not be present in the prefix of any other code. The tree created above helps in maintaining the property.
 
 <a name="lz77"/>
 
@@ -34,7 +40,7 @@ Deflate is a lossless data compression algorithm, that uses both LZ77 or its der
 In our work, we implemented slightly simplified realisation of deflate algorithm, which though uses the main idea of it. Huffman tree for encoded via LZ77 message is usually created dynamically. Algorithm also supports different modes of encoding (no compression / compressed with dynamic Huffman codes). Fixed Huffman codes table was rejected so to make the memory consumption less (It does not influence the performance that much, though takes some space, which is visible for little chunks of data).
 
 ### Short specification:
--  The block sizes are arbitrary, except that non-compressible blocks are limited to 65,535 bytes.
+- The block sizes are arbitrary, except that non-compressible blocks are limited to 65,535 bytes.
 - Each block is compressed using a combination of the LZ77 algorithm and Huffman coding.
 - The representation used in the "deflate" format limits distances to 32K bytes and lengths to 258 bytes, but does not limit the size of a block, except for uncompressible blocks, which are limited as noted above.
 
