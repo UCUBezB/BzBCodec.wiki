@@ -5,10 +5,13 @@ There are two kinds of codecs; lossless, and lossy. Lossless codecs, like PKZIP 
 ## BzBCodec
 BzBCodec -- project-codec which provides an opportunity to convert images (.jpg, .png), videos (.mp4, .mov) and audio (.mp3) to files with .bvbi (for images), .bzbv (for videos), .bzba (for audio files). 
 ## Converter
-Converter is implemented using 4 different compression algorithms:
+Converter is implemented by using lz77 algorithm as default algorithm for compression.\
+Implementation of converter allows specifying algorithm for compression among implemented:
 - Huffman
 - LZ77 (written by using numpy arrays which allows us to compress/decompress audio and videos pretty fast.)
 - LZW
-- Deflate
+- Deflate \
+
+Converter allows compressing your image, video or audio file and saving them in a lossless way in our bzb format.
 ## Player
 BzBCodec-project contains a player for images, videos, audios in file with our extensions which works asynchronously (decompress and play files simultaneously).
