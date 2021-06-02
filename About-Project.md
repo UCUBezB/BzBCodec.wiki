@@ -8,7 +8,10 @@ BzBCodec -- project-codec which provides an opportunity to convert images (.jpg,
 Converter is implemented by using lz77 algorithm as default algorithm for compression.\
 Implementation of converter allows specifying algorithm for compression among implemented:
 - Huffman
-- LZ77 (written by using numpy arrays which allows us to compress/decompress audio and videos pretty fast.)
+- LZ77 (algorithm is default algorithm for compressing of the codec and there are many reasons for that):
+    * Custom implementation of the algorithm to ensure its usability in our case
+    * Algo is written by using numpy arrays
+    * Algorithm is optimised to ensure its speed
 - LZW
 - Deflate
 
