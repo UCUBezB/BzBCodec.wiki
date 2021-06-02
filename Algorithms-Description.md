@@ -22,6 +22,9 @@ LZ77 uses the already scanned portion of the message as a dictionary. To achieve
 
 As a data model, LZ77 uses a "sliding" window on the message, divided into two unequal parts. The first, larger in size, includes the already viewed part of the message. The second, much smaller one, is a buffer containing not yet encoded characters from the input stream. The algorithm tries to find a fragment in the dictionary that matches the contents of the buffer.
 
+#### Example
+Input string: ``` aabbaaaaaaaaabbaaab ```
+
 <a name="lzw"/>
 
 # LZW
