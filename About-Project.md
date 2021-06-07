@@ -1,4 +1,4 @@
-# [Codeyc Basics](https://www.streamingmedia.com/Articles/ReadArticle.aspx?ArticleID=74487)
+# [Codec Basics](https://www.streamingmedia.com/Articles/ReadArticle.aspx?ArticleID=74487)
 Codecs are compression technologies and have two components, an encoder to compress the files, and a decoder to decompress. There are codecs for data (PеKZIP), still images (JPEG, GIF, PNG), audio (MP3, AAC) and video (Cinepak, MPEG-2, H.264, VP8).
 There are two kinds of codecs; lossless, and lossy. Lossless codecs, like PKZIP or PNG, reproduce the same exact file as the original upon decompression.
 
