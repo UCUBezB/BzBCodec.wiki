@@ -17,4 +17,4 @@ Implementation of converter allows specifying algorithm for compression among im
 
 Converter allows compressing your image, video or audio file and saving them in a lossless way in our bzb format.
 ## Player
-BzBCodec-project contains a player for images, videos, audios in file with our extensions which works asynchronously (decompress and play files simultaneously).
+BzBCodec-project contains a player for images, videos, audios in native file formats which works asynchronously (decompresses and plays media in two threads).
